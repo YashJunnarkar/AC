@@ -1,0 +1,253 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f7fa;
+}
+
+.main-wrapper {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-heading {
+  margin-top: 28px;
+  margin-bottom: 16px;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  color: #2b3441;
+}
+
+.content-row {
+  width: 98vw;
+  max-width: 1350px;
+  display: flex;
+  justify-content: center;
+  gap: 42px;
+}
+
+.catalog-panel,
+.workflow-panel {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 28px #0001;
+  padding: 26px 18px 26px 18px;
+  min-width: 320px;
+  max-width: 430px;
+  width: 30vw;
+  margin-bottom: 22px;
+  min-height: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.catalog-panel {
+  align-items: flex-start;
+}
+
+.catalog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.block-card {
+  background: #e8eef5;
+  border-radius: 11px;
+  box-shadow: 0 1px 7px #0001;
+  padding: 15px 13px 11px 16px;
+  margin-bottom: 1px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.11rem;
+  transition: box-shadow .14s;
+}
+.block-card:hover {
+  background: #d5e2f8;
+  box-shadow: 0 6px 14px #2261ab23;
+}
+.block-icon {
+  font-size: 1.42em;
+}
+.block-title {
+  font-weight: 600;
+}
+
+.workflow-panel {
+  align-items: center;
+  position: relative;
+  width: 35vw;
+  min-width: 320px;
+  min-height: 470px;
+}
+
+.workflow-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.workflow-block {
+  background: #f7fafd;
+  border-radius: 9px;
+  box-shadow: 0 1px 6px #0001;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 11px;
+  padding: 10px 15px;
+  font-size: 1.07rem;
+}
+.workflow-block-label {
+  font-weight: 600;
+}
+
+.specify-btn {
+  background: #3362e2;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 7px 15px;
+  margin-right: 7px;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background .10s;
+}
+.specify-btn:hover {
+  background: #2251c4;
+}
+.remove-btn {
+  background: #fff2f2;
+  color: #bb2222;
+  border: none;
+  border-radius: 7px;
+  padding: 7px 11px;
+  font-size: 1.02rem;
+  cursor: pointer;
+  transition: background .10s;
+}
+.remove-btn:hover {
+  background: #ffe2e2;
+}
+
+.workflow-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 13px;
+}
+
+.primary-btn,
+.secondary-btn {
+  font-size: 1.07rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background .13s;
+}
+
+.primary-btn {
+  background: #2261ab;
+  color: #fff;
+}
+.primary-btn:disabled {
+  background: #c4cbd6;
+  color: #fff;
+  cursor: not-allowed;
+}
+.secondary-btn {
+  background: #fff;
+  color: #2261ab;
+  border: 1.4px solid #d7e1f7;
+}
+.secondary-btn:hover {
+  background: #f1f7ff;
+}
+
+.workflow-total {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  padding: 5px 0;
+  text-align: right;
+}
+.highlight {
+  color: #1f943e;
+  font-weight: 700;
+}
+
+.empty-workflow {
+  color: #bbb;
+  margin-top: 18px;
+  text-align: center;
+}
+
+/* Modal styles, slightly bigger */
+.modal-backdrop {
+  position: fixed;
+  z-index: 20;
+  left: 0; top: 0;
+  width: 100vw; height: 100vh;
+  background: #0007;
+  display: flex; align-items: center; justify-content: center;
+}
+.spec-modal {
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px 24px 16px 24px;
+  min-width: 280px;
+  min-height: 150px;
+  box-shadow: 0 5px 22px #2261ab29;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 30;
+}
+.spec-modal h3 {
+  margin: 0 0 16px 0;
+  font-size: 1.15rem;
+}
+.choice-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.choice-btn {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 8px;
+  background: #eaf1fc;
+  color: #2251c4;
+  font-weight: 600;
+  font-size: 1.05rem;
+  cursor: pointer;
+  margin-bottom: 2px;
+  transition: background .12s;
+}
+.choice-btn:hover {
+  background: #2261ab;
+  color: #fff;
+}
+.modal-close {
+  margin-top: 16px;
+  background: #fff;
+  border: 1.4px solid #d7e1f7;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 1.04rem;
+  color: #2251c4;
+  cursor: pointer;
+  transition: background .12s;
+}
+.modal-close:hover {
+  background: #f1f7ff;
+}
